@@ -24,7 +24,9 @@ Below we will use command line for illustration purpose.
     ![](https://miro.medium.com/max/1094/1*ihco-ShEHQtbwHBGmtIOZg.png)
 5. Verify X server icon is in the system tray
     ![](https://miro.medium.com/max/1094/1*VoXIat-NRS1M4hov0UHRwQ.png)
-6. In the repo's root folder, run `docker-compose up`.
+6. Open a CMD terminal window, use `ipconfig` to find your computer's IP
+7. Edit `docker-compose`, line says `DISPLAY:`, **change it to** `$DISPLAY: "192.168.0.16:1"`, assuming your P is `192.168.0.16`. Change accordingly.
+8. In the repo's root folder, run `docker-compose up`.
 
 ## Choose DeepLabCut or Simba, not both
 
