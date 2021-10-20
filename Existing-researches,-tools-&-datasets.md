@@ -4,6 +4,7 @@ These are basic building blocks one should get familiar w/ in order to achieve t
 
 ## ML tools
 
+- [list of ML software](https://en.wikipedia.org/wiki/Comparison_of_deep-learning_software) by wikipedia
 - [tensorflow]()
 - [pytorch]()
 
