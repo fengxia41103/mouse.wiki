@@ -38,13 +38,19 @@ def FrameCapture(path):
   
         count += 1
 ```
-Instead of `imwrite` to create image on disk, one could also hold them in memory for further processing. This decision depends on the workflow you are designing. In our case, image will be dumped to disk first, then meta data (eg. image size, grayscale) be extracted and managed by backend. This step will be completely separated from ML steps.
+Note:
 
-# Load image & data
+1. Instead of `imwrite` to create image on disk, one could also hold them in memory for further processing. This decision depends on the workflow you are designing. In our case, image will be dumped to disk first, then meta data (eg. image size, grayscale) be extracted and managed by backend. This step will be completely separated from ML steps.
+
+2. Code above will dump frame by frame. CV can also seek/skip frame. However, seeking is expansive. So it's much better to _seek the dumped image file_ instead of grabbing that frame from video file on the fly.
+
+# Load image & label
 
 First, regardless the loading methods, you get [tf.data.Dataset](https://www.tensorflow.org/api_docs/python/tf/data/Dataset) in return.
 
-- [load from disk](https://www.tensorflow.org/api_docs/python/tf/keras/utils/image_dataset_from_directory): 
+## Load images from disk
+
+[Loading from disk](https://www.tensorflow.org/api_docs/python/tf/keras/utils/image_dataset_from_directory) will achieve three things in one bang: image processing (eg. rgb &rarr; grayscale, cropping, scaling), image loading, and image labeling (based on folder name using `labels="inferred"`).
 
 ```python
 tf.keras.utils.image_dataset_from_directory(
