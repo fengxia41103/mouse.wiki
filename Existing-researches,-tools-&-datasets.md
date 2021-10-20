@@ -25,6 +25,7 @@ These are basic building blocks one should get familiar w/ in order to achieve t
 
 - [Machine Learning in Modeling of Mouse Behavior
 ](https://www.frontiersin.org/articles/10.3389/fnins.2021.700253/full)
+- [more from google search](https://scholar.google.com/scholar?q=machine+learning+mice+movement+dataset&hl=en&as_sdt=0&as_vis=1&oi=scholart)
 
 ## Tools
 
