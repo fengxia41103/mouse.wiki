@@ -35,4 +35,5 @@ These are basic building blocks one should get familiar w/ in order to achieve t
 
 # how to design a pipeline
 
+- [TF train & evaluate](https://www.tensorflow.org/guide/keras/train_and_evaluate)
 - [TF custom training](https://www.tensorflow.org/tutorials/customization/custom_training_walkthrough)
