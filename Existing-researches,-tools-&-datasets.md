@@ -32,3 +32,7 @@ These are basic building blocks one should get familiar w/ in order to achieve t
 
 - [deeplabcut](https://github.com/DeepLabCut/DeepLabCut), its [official docker image](https://hub.docker.com/r/deeplabcut/deeplabcut)
 - [simba](https://github.com/sgoldenlab/simba), no official docker image as of 10/20/2021
+
+# how to design a pipeline
+
+- [TF custom training](https://www.tensorflow.org/tutorials/customization/custom_training_walkthrough)
