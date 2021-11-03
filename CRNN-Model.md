@@ -1,6 +1,6 @@
 
 # CRNN model
-Combination of **Time Distributed Convolutional Neural Network** and **Recurrent Neural Network(GRU)**
+Combination of **Time Distributed Convolutional Neural Network** and **Recurrent Neural Network(Gated Recurrent Unit)**
 
 
 ## Convolutional Neural Network
