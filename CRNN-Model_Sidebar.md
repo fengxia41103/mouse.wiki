@@ -1,3 +1,0 @@
-# CRNN model
-## CNN
-## RNN
