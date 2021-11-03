@@ -1,5 +1,4 @@
 
-# CRNN model
 Combination of **Time Distributed Convolutional Neural Network** and **Recurrent Neural Network(Gated Recurrent Unit)**
 
 
