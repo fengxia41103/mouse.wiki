@@ -21,12 +21,12 @@ An example for RNN is stock price prediction based on previous prices. In order 
 
 The image shows an example of RNN using JAZZ as input for a simple RNN model.
 
-![](https://www.dummies.com/wp-content/uploads/deep-learning-recurrent-neural-networks.png)
+![RNN](https://www.dummies.com/wp-content/uploads/deep-learning-recurrent-neural-networks.png)
 
 
 ## Time Distributed CRNN Model
 
-![](https://miro.medium.com/max/700/1*0dNoo5Y8AnUoXMSFLWpIyA.gif)
+![TimeDistributedCRNN](https://miro.medium.com/max/700/1*0dNoo5Y8AnUoXMSFLWpIyA.gif)
 
 
 In our case, the time is the length of small video clips, 21 frames here. Each input, which is one row of the dataset, should have shape [time(21 frames), width, length, channel(1)]. As a result, the whole input dataset must be **5-dimension**, **[rows, time, width, length, channel]**.
